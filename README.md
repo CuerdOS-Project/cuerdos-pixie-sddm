@@ -1,24 +1,10 @@
-# ✨ Pixie SDDM
+# ✨ CuerdOS Pixie SDDM
 
 A clean, modern, and minimal SDDM theme inspired by Google Pixel UI and Material Design 3. Supports both the latest **Qt6** engine and legacy **Qt5** systems.
 
 <div align="center">
   <img src="screenshots/lock_screen.png" width="45%" alt="Lock Screen" />
   <img src="screenshots/login_screen.png" width="45%" alt="Login Screen" />
-</div>
-
-<div align="center">
-  <img src="screenshots/lock_screen_2.png" width="22%" />
-  <img src="screenshots/login_screen_2.png" width="22%" />
-  <img src="screenshots/lock_screen_3.png" width="22%" />
-  <img src="screenshots/login_screen_3.png" width="22%" />
-</div>
-
-<div align="center">
-  <img src="screenshots/lock_screen_4.png" width="22%" />
-  <img src="screenshots/login_screen_4.png" width="22%" />
-  <img src="screenshots/lock_screen_5.png" width="22%" />
-  <img src="screenshots/login_screen_5.png" width="22%" />
 </div>
 
 ## 🌟 Features
